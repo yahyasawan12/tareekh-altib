@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="paper" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>تاريخ الطب</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>window.BOOK_CHUNKS = [];</script>
+</head>
+<body class="spread-mode">
+
+  <!-- الشريط العلوي النحيف -->
+  <header class="reader-bar">
+    <div class="bar-inner">
+      <div class="bar-right">
+        <button id="openDrawerBtn" class="icon-btn" aria-label="فهرس الكتاب" title="فهرس الكتاب">
+          <svg viewBox="0 0 24 24" class="ico"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <span class="hide-xs">الفهرس</span>
+        </button>
+        <span class="brand-title">تاريخ الطب</span>
+      </div>
+
+      <div class="bar-center">
+        <button id="openSearchBtn" class="icon-btn" aria-label="بحث في الكتاب" title="بحث فوري في كل الكتاب">
+          <svg viewBox="0 0 24 24" class="ico"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span class="hide-sm">بحث</span>
+        </button>
+
+        <button id="toggleModeBtn" class="icon-btn accent-outline" title="أدوات الحفظ وأسبوع المادة">
+          <svg viewBox="0 0 24 24" class="ico"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          <span id="modeBtnLabel">أسبوع المادة</span>
+        </button>
+
+        <button id="layoutToggleBtn" class="icon-btn hide-mobile" title="التبديل بين صفحتين أفقي أو صفحة واحدة">
+          <svg viewBox="0 0 24 24" class="ico"><path d="M2 5h8a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H2V5zm20 0h-8a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h8V5z"/></svg>
+          <span id="layoutBtnLabel">صفحتان</span>
+        </button>
+
+        <div class="popover-wrap">
+          <button id="blurMenuBtn" class="icon-btn" aria-label="إخفاء للحفظ" title="إخفاء التواريخ والأسماء للاختبار">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a21.77 21.77 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a21.8 21.8 0 0 1-2.16 3.19M1 1l22 22"/></svg>
+            <span class="hide-sm">إخفاء</span>
+          </button>
+          <div id="blurPopover" class="popover hidden">
+            <div class="popover-title">أخفِ واضغط على الكلمة للكشف</div>
+            <label class="chk-row"><span class="hl-date">التواريخ والأرقام</span><input type="checkbox" data-blur-chk="date" /></label>
+            <label class="chk-row"><span class="hl-person">الأعلام والآلهة</span><input type="checkbox" data-blur-chk="person" /></label>
+            <label class="chk-row"><span class="hl-term">الكتب والمصطلحات</span><input type="checkbox" data-blur-chk="term" /></label>
+            <label class="chk-row"><span class="hl-first">الأوائل والألقاب</span><input type="checkbox" data-blur-chk="first" /></label>
+            <button id="clearBlurBtn" class="btn-full">إظهار الكل</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bar-left">
+        <button id="fontDownBtn" class="mini-btn" title="تصغير الخط">أ-</button>
+        <button id="fontUpBtn" class="mini-btn" title="تكبير الخط">أ+</button>
+        <button id="themeBtn" class="icon-btn" title="تغيير الثيم">
+          <svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <span id="themeText" class="hide-sm">ورقي</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- شريط البحث الفوري المنبثق -->
+  <div id="searchModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <input id="globalSearchInput" type="search" placeholder="ابحث عن عالم، تاريخ، كتاب، مرض، أو دواء في كل الكتاب..." autocomplete="off" />
+        <button id="closeSearchBtn" class="mini-btn" aria-label="إغلاق">✕</button>
+      </div>
+      <div id="globalSearchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- فهرس الكتاب الجانبي -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="indexDrawer" class="index-drawer">
+    <div class="drawer-head">
+      <div>
+        <h2>تاريخ الطب</h2>
+        <p class="muted">5 فصول • 40 مبحثاً</p>
+      </div>
+      <button id="closeDrawerBtn" class="mini-btn" aria-label="إغلاق">✕</button>
+    </div>
+
+    <div class="progress-box">
+      <div class="prog-row"><span>إنجاز الكتاب الكامل</span><strong id="bookPctLabel">0%</strong></div>
+      <div class="prog-track"><div id="bookPctFill" class="prog-fill"></div></div>
+      <div class="prog-row" style="margin-top:8px;"><span>إنجاز الفصل الحالي</span><strong id="curChPctLabel">0%</strong></div>
+      <div class="prog-track"><div id="curChPctFill" class="prog-fill blue"></div></div>
+      <div class="prog-row muted" style="margin-top:8px;"><span>فقرات للمراجعة ★</span><strong id="reviewCountLabel">0</strong></div>
+    </div>
+
+    <div id="drawerChapters" class="drawer-chapters"></div>
+  </aside>
+
+  <!-- مساحة القراءة -->
+  <main class="workspace">
+    <div id="readerView">
+      <div id="bookSpreadContainer" class="book-spread"></div>
+
+      <div class="page-nav">
+        <button id="prevSpreadBtn" class="nav-btn">→ الصفحة السابقة</button>
+        <div id="spreadIndicator" class="muted"></div>
+        <button id="nextSpreadBtn" class="nav-btn">الصفحة التالية ←</button>
+      </div>
+      <div class="swipe-hint muted">يمكنك تقليب الصفحات بالسحب يميناً ويساراً باللمس</div>
+    </div>
+
+    <!-- واجهة أسبوع المادة وأدوات الحفظ -->
+    <div id="examView" class="hidden exam-wrap">
+      <div class="book-page">
+        <div class="page-header">
+          <strong>أسبوع المادة وأدوات الحفظ</strong>
+          <svg width="78" height="14" viewBox="0 0 90 16" fill="none"><path d="M0 8 H26 L32 2 L37 14 L42 5 L46 8 H90" stroke="var(--ecg-color)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <select id="chapterFilterSelect" class="ch-select" aria-label="تصفية حسب الفصل"></select>
+        </div>
+
+        <div class="exam-tabs">
+          <button data-etab="brainstorm" class="etab-btn">العصف الذهني</button>
+          <button data-etab="timeline" class="etab-btn">التواريخ والأرقام</button>
+          <button data-etab="people" class="etab-btn">الأعلام والكتب</button>
+          <button data-etab="traps" class="etab-btn">رادار المتشابهات</button>
+          <button data-etab="flashcards" class="etab-btn">البطاقات الذكية</button>
+          <button data-etab="match" class="etab-btn">مطابقة الألقاب</button>
+          <button data-etab="review" class="etab-btn">للمراجعة ★</button>
+          <button data-etab="quiz" class="etab-btn">اختبار أتمتة</button>
+        </div>
+
+        <div id="examTabBody"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- ملفات الفصول (يتم تحميل الموجود منها تلقائياً) -->
+  <script src="data/ch1_p1.js"></script>
+  <script src="data/ch1_p2.js"></script>
+  <script src="data/ch1_p3.js"></script>
+  <script src="data/ch2_p1.js"></script>
+  <script src="data/ch2_p2.js"></script>
+  <script src="data/ch2_p3.js"></script>
+  <script src="data/ch3_p1.js"></script>
+  <script src="data/ch3_p2.js"></script>
+  <script src="data/ch4_p1.js"></script>
+  <script src="data/ch4_p2.js"></script>
+  <script src="data/ch4_p3.js"></script>
+  <script src="data/ch5_p1.js"></script>
+  <script src="data/ch5_p2.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
