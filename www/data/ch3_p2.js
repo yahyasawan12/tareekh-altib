@@ -4,326 +4,317 @@ window.BOOK_CHUNKS.push({
     {
       chapterId: "ch3",
       sectionId: "ch3_s4",
-      headerTitle: "المبحث الرابع — أوروبا (القرن 16 و17 و18)",
-      bookRef: "ص 167 – 173",
+      headerTitle: "المبحث الرابع (ج1) — تطور الطب الأوروبي في عصر النهضة والقرنين 16 و17م",
+      bookRef: "ص 167 – 172",
       blocks: [
         {
           id: "ch3_s4_b1",
           ribbon: "rose",
-          title: "عصر النهضة والقرن 16م: التشريح والجراحة والعدوى والكيمياء الدوائية",
+          title: "تحوّل عصر النهضة، التشريح السطحي، وعلماء القرن السادس عشر",
           bullets: [
-            "اتسع العلم بجهود <span class='hl hl-person'>تيخو براهي</span> و<span class='hl hl-person'>كوبرنيكوس</span> واختراع <span class='hl hl-term'>المطبعة بألمانيا (ق 15م)</span> واكتشاف كولومبوس؛ وبرز مبدآن حول التشريح (حرمة الجسد vs الفضول العلمي ورعاية المرضى)، ثم بالقرن 19م حُقنت الجثث بمواد مانعة لتكاثر الميكروبات."
+            "<strong>بداية التحول (ق 15–16م):</strong> اتّسع عالم أرسطو وأفلاطون بجهود الدانماركي <span class='hl hl-person'>تيخو براهي</span> والبولندي <span class='hl hl-person'>كوبرنيكوس</span>، وخاض <span class='hl hl-person'>كولومبوس</span> مغامرة اكتشاف «الهند الغربية»، واخترعت <span class='hl hl-term'>المطبعة في ألمانيا</span> (ق 15) فلم تعد اللاتينية وحدها لغة العلم.",
+            "<strong>المبدآن الأخلاقيان المتعارضان بالتشريح:</strong> الأول يرى سلخ الجثة انتهاكاً للمقدسات، والثاني يدفعه الفضول ورعاية المرضى للتشريح. شُرّحت جثث المحكومين بالإعدام وجثث المقابر في إيطاليا وباريس ومونبلييه، ثم سُمح بالتشريح قانونياً، وفي ق 19م حُقنت الجثث بمواد تمنع تكاثر الميكروبات. وكان الإيطالي <span class='hl hl-person'>بريخاريو دا كابري</span> (<span class='hl hl-date'>1470–1530م</span>، أستاذ ببولونيا) <span class='hl hl-first'>النموذج الأمثل في طباعة مؤلفات مصوّرة في التشريح</span>."
           ],
           table: {
-            headers: ["العالم (ق 16م)", "أهم الإنجازات والألقاب والمؤلفات"],
+            headers: ["عالِم القرن 16م", "التاريخ والأصل", "المؤلفات والإنجازات الامتحانية (ص 168–171)"],
             rows: [
-              ["<strong>بريخاريو دا كابري</strong><br><span class='hl hl-date'>1470–1530م</span> (بولونيا)", "النموذج الأمثل لطباعة مؤلفات مصورة في علم التشريح."],
-              ["<strong>أندرياس فاسليوس</strong><br><span class='hl hl-date'>1514–1564م</span> (بروكسيل)", "كتابه <span class='hl hl-term'>«تركيب الجسم البشري في 7 أجزاء»</span> (طُبع ببازل <span class='hl hl-date'>1543م</span> بإشراف <span class='hl hl-person'>أوبرينوس</span>)؛ توفي بالأراضي المقدسة <span class='hl hl-date'>1564م</span>."],
-              ["<strong>أمبرواز باريه</strong><br>ولد <span class='hl hl-date'>1509م</span> (فرنسا)", "جراح حرب؛ <span class='hl hl-first'>الفضل في التخلي عن كي الجروح بالزيت المغلي أو الحديد المحمى</span>، ابتكر ضماداً خاصاً وكتب بالفرنسية."],
-              ["<strong>جيدو جيدي</strong><br><span class='hl hl-date'>1509–1569م</span> (إيطاليا)", "اشتهر بـ <span class='hl hl-term'>التكميل الجراحي للأنف المجدوع</span> بقطعة جلد من الذراع (طريقة هندية)."],
-              ["<strong>جان فرنل</strong><br><span class='hl hl-date'>1497–1558م</span> (فرنسا)", "كتابه <span class='hl hl-term'>«الطب العام»</span>؛ <span class='hl hl-first'>مبتكر مصطلح الفسيولوجي (physiologie)</span> وأضاف لتصنيف الأمراض."],
-              ["<strong>جيرولامو فراكستور</strong><br><span class='hl hl-date'>1482–1553م</span> (فيرون)", "قصيدته (<span class='hl hl-date'>1530م</span>) عن <span class='hl hl-term'>السفلس (Syphilis)</span> وكتابه عن العدوى (<span class='hl hl-date'>1546م</span>)؛ مصطلح <span class='hl hl-term'>إنفلونزا</span>؛ ميّز بين <span class='hl hl-first'>العدوى المباشرة وغير المباشرة</span>."],
-              ["<strong>باراسيلوس</strong><br><span class='hl hl-date'>1493–1540م</span> (ألمانيا)", "رفض أرسطو وجالينوس، امتدح <span class='hl hl-drug'>ملح الأنتيموان (الكحل)</span>، ويُعد <span class='hl hl-first'>أبا الكيمياء الدوائية</span>."]
+              ["<span class='hl hl-person'>مجد فاسليوس</span> (أندرياس فاسليوس)", "<span class='hl hl-date'>1514–1564م</span> (بروكسل؛ توفي بالأراضي المقدسة)", "كتابه <strong>«تركيب الجسم البشري في سبعة أجزاء»</strong> (ظهر ببازل <span class='hl hl-date'>1543م</span> بإشراف صديقه <span class='hl hl-person'>أوبرينوس</span>)؛ يتسم بدقة الرسم وعمق الملاحظة."],
+              ["<span class='hl hl-person'>أمبرواز باريه</span> (دورة)", "وُلد <span class='hl hl-date'>1509م</span> قرب لافال (فرنسي)", "جراح حرب؛ <span class='hl hl-first'>تخلّى عن كي الجروح بالزيت المغلي أو الحديد المحمى</span> واكتشف أن جرح الطلق الناري غير سام، واستعمل ضماداً من ابتكاره، وكتب بالفرنسية."],
+              ["<span class='hl hl-person'>جيدو جيدي</span> (دورة)", "<span class='hl hl-date'>1509–1569م</span> (إيطالي)", "اشتهر بـ <span class='hl hl-first'>التكميل الجراحي للأنف المجدوع</span> باستخدام قطعة جلد من الذراع (طريقة هندية قديمة)."],
+              ["<span class='hl hl-person'>جان فرنل</span> (دورة)", "<span class='hl hl-date'>1497–1558م</span> (فرنسي)", "صاحب كتاب <strong>«الطب العام»</strong>؛ <span class='hl hl-first'>ابتكر مصطلح الفسيولوجي (علم وظائف الأعضاء)</span> ووسّع برنامج أبقراط وتصنيف الأمراض."],
+              ["<span class='hl hl-person'>جيرلامو فراكستور</span>", "<span class='hl hl-date'>1482–1553م</span> (إيطالي، جامعة فيرون)", "كتب قصيدة شعرية عن <span class='hl hl-term'>الزهري</span> (<span class='hl hl-date'>1530م</span>: الراعي <span class='hl hl-term'>سفلس Syphilis</span> بدل «المرض الفرنسي»)؛ وكتاب «العدوى والشفاء» (<span class='hl hl-date'>1546م</span>) ميّز فيه بين <span class='hl hl-first'>العدوى المباشرة</span> (السل والجذام) و<span class='hl hl-first'>غير المباشرة</span> (الطاعون والتيفوس). واعتقد الأطباء أن الأوبئة من الهواء الفاسد ← أصل كلمة <span class='hl hl-term'>إنفلونزا (Influenza)</span>."],
+              ["<span class='hl hl-person'>باراسيلوس</span> (دورة)", "<span class='hl hl-date'>1493–1540م</span> (ألماني)", "رفض أرسطو وجالينوس؛ عالج جروح الأسلحة النارية بضماد ملطف غير مؤلم؛ نصح بالمعادن وأشباه الفلزات وخاصة <span class='hl hl-drug'>ملح الأنتيموان (الكحل)</span>؛ لُقّب بـ <span class='hl hl-first'>أبي الكيمياء الدوائية</span>."]
             ]
           }
         },
         {
           id: "ch3_s4_b2",
           ribbon: "blue",
-          title: "اكتشافات القرن 17م والقرن 18م",
-          bullets: [
-            "<strong>القرن 17م (الدورة الدموية واللمف والمجهر والكيمياء):</strong>",
-            "• <span class='hl hl-person'>وليم هارفي (1578–1657م)</span>: «دراسة تشريحية في حركة القلب والدم في الحيوانات» (<span class='hl hl-date'>1628م</span>؛ طُبعت خطأً بالكتاب ص 171 سنة 1926م)؛ و<span class='hl hl-person'>ريتشارد لور (1631–1691م)</span> أكمل عمله.",
-            "• <strong>الجهاز اللمفاوي:</strong> <span class='hl hl-person'>بارتولميو إستاكيو</span> (القناة الصدرية) ← <span class='hl hl-person'>جاسبار أسيلي (1622م)</span> (الأوعية اللمفاوية بالمساريقا) ← <span class='hl hl-person'>جان بيكيه</span> (التقاء اللمف بالدورة الدموية تحت الترقوة).",
-            "• <strong>المجهر والمبيض والغاز والكينا:</strong> <span class='hl hl-person'>أنطون فون ليونهوك (1632–1723م)</span> صنع <span class='hl hl-first'>الميكروسكوب</span> واكتشف الكريات الحمر والشعيرات والحيوانات المنوية | <span class='hl hl-person'>نيل ستنسن</span> و<span class='hl hl-person'>ريجنر دو جراف</span> (<span class='hl hl-term'>جريب دو جراف</span> بالمبيضين) | <span class='hl hl-person'>فون هيلمونت (1577–1644م)</span> <span class='hl hl-first'>مبتكر كلمة غاز (gaz)</span> | اكتشاف <span class='hl hl-drug'>الكيناكينا</span> (هنود البيرو) واستخراج <span class='hl hl-drug'>الكينين</span> للملاريا.",
-            "<strong>القرن 18م:</strong> <span class='hl hl-person'>وليم كولن (1712–1790م)</span> (تصنيف الأمراض) | <span class='hl hl-person'>فردريش هوفمان (1660–1742م)</span> من جامعة هال (<span class='hl hl-first'>مصطلح علم تشريح الأمراض Anatomic Pathologique</span>) | ظهور <span class='hl hl-first'>التطعيم ضد الجدري</span> كأول أسلوب طبي جماعي."
-          ],
-          note: "تنبيهات طباعية في الكتاب: ص 171 طُبعت سنة كتاب هارفي 1926م (والصواب 1628م كما في ص 212)، وص 173 طُبع ميلاد هوفمان 16660 (والصواب 1660م)."
+          title: "علماء واكتشافات القرن السابع عشر (العقلانية والميكروسكوب والكيناكينا)",
+          table: {
+            headers: ["العالِم (ق 17م)", "التاريخ", "الاكتشاف الامتحاني الدقيق (ص 171–172)"],
+            rows: [
+              ["<span class='hl hl-person'>وليم هارفي</span>", "<span class='hl hl-date'>1578–1657م</span>", "دراسته الشهيرة (<span class='hl hl-date'>1626م</span>): «دراسة تشريحية في حركة القلب والدم في الحيوانات»؛ درس اللمف دون اكتشاف دورته."],
+              ["<span class='hl hl-person'>جاسبار أسيلي</span> و<span class='hl hl-person'>بارتولميو إستاكيو</span>", "أسيلي (<span class='hl hl-date'>1622م</span>) / إستاكيو (قبله بقرن)", "أسيلي: <span class='hl hl-first'>الأوعية اللمفاوية بالمساريقا</span> أثناء الهضم • إستاكيو: <span class='hl hl-first'>القناة الصدرية</span>."],
+              ["<span class='hl hl-person'>جان بيكيه</span>", "باريسي", "درس العقد اللمفاوية ونهاية الأوعية اللبنية بتجويف البطن (تحمل اسمه) والتقاء اللمف بالدورة الدموية تحت الترقوة."],
+              ["<span class='hl hl-person'>أنطون فون ليونهوك</span>", "<span class='hl hl-date'>1632–1723م</span> (صانع نظارات)", "<span class='hl hl-first'>صنع الميكروسكوب</span>؛ اكتشف الكريات الحمر والشعيرات الدموية والحيوانات المنوية."],
+              ["<span class='hl hl-person'>نيل ستنسن</span> و<span class='hl hl-person'>ريجنر دو جراف</span>", "ستنسن (<span class='hl hl-date'>1638–1687م</span>، دانماركي) / دو جراف (هولندي)", "اكتشفا الجريبات في المبيضين ← <span class='hl hl-first'>جريب دو جراف</span>."],
+              ["<span class='hl hl-person'>ريتشارد لور</span>", "<span class='hl hl-date'>1631–1691م</span>", "أكمل عمل هارفي بوصف الدورة الدموية؛ ارتبط اسمه بتاريخ أمراض القلب."],
+              ["<span class='hl hl-person'>جان باتيست فون هيلمونت</span> (دورة)", "<span class='hl hl-date'>1577–1644م</span>", "رائد الكيمياء الطبية بشمال أوروبا و<span class='hl hl-first'>مبتكر كلمة غاز (gaz)</span>."]
+            ]
+          },
+          note: "أهم اكتشاف بوظائف الأعضاء في ق 17م: نبات «الكيناكينا» (استخدمه هنود البيرو للحمى، واستُخرج منه الكينين Quinin لعلاج الملاريا)."
         }
       ]
     },
     {
       chapterId: "ch3",
       sectionId: "ch3_s4",
-      headerTitle: "أوروبا — القرن 19م وبداية القرن 20م",
-      bookRef: "ص 173 – 181",
+      headerTitle: "المبحث الرابع (ج2) — القرنان 18 و19م: الجراثيم، الخلية، وكيمياء الاستخلاص",
+      bookRef: "ص 173 – 177",
       blocks: [
         {
           id: "ch3_s4_b3",
-          ribbon: "green",
-          title: "الفسيولوجيا والجراثيم والكيمياء التحليلية والجراحة",
+          ribbon: "rose",
+          title: "القرن الثامن عشر + قمم القرن التاسع عشر (من فوركوري إلى فوهلر)",
           bullets: [
-            "أصلح <span class='hl hl-person'>أنطون فوركوري (1755–1809م)</span> التعليم بفرنسا وأنشأ مدارس <span class='hl hl-term'>باريس ومونبلييه وستراسبورج</span>؛ وأسس <span class='hl hl-person'>ويليام أوسلر (1849–1919م)</span> مع الجراح <span class='hl hl-person'>هالشتد</span> مدرسة <span class='hl hl-term'>جون هوبكنز</span>؛ وأسس <span class='hl hl-person'>جان مارتان شاركو (1825–1893م)</span> مدرسة مستشفى <span class='hl hl-term'>السالبتريير</span> بباريس."
+            "<strong>القرن الثامن عشر:</strong> أصبح الطب أكثر علمانية وتنظيماً، وهو <span class='hl hl-first'>القرن المؤسس لعلم وظائف الأعضاء الحديث</span>. قسّم <span class='hl hl-person'>وليم كولن</span> (<span class='hl hl-date'>1712–1790م</span>) الأمراض لطبقات ومراتب؛ ويعود مصطلح <span class='hl hl-first'>علم تشريح الأمراض (Anatomic Pathologique)</span> للألماني <span class='hl hl-person'>فريدريش هوفمان</span> (<span class='hl hl-date'>1660–1742م</span>، جامعة هال — سؤال دورة!). وظهر <span class='hl hl-first'>التطعيم ضد الجدري</span> كأول أسلوب طبي جماعي.",
+            "<strong>إصلاح النظام الطبي الفرنسي (ق 19م):</strong> فُكّكت الكليات القديمة وأذنت الجمعية التأسيسية للكيميائي <span class='hl hl-person'>أنطون فوركوري</span> (<span class='hl hl-date'>1755–1809م</span>) بإنشاء 3 مدارس طبية (<span class='hl hl-term'>باريس، مونبلييه، ستراسبورغ</span>)."
           ],
           table: {
-            headers: ["العالم والتاريخ", "الاكتشاف / الإنجاز الحاسم"],
+            headers: ["عالِم القرن 19م", "التاريخ", "الإنجازات والمصطلحات الامتحانية (ص 174–177)"],
             rows: [
-              ["<strong>فرانسوا ماجندي</strong> (<span class='hl hl-date'>1783–1855م</span>)", "الفسيولوجيا التجريبية وابتكار <span class='hl hl-term'>الصيدلة التجريبية</span>."],
-              ["<strong>كلود برنار</strong> (<span class='hl hl-date'>1813–1878م</span>)*", "مفهوم <span class='hl hl-term'>الوظيفة</span> و<span class='hl hl-term'>الوسط الداخلي</span>؛ كتاب <span class='hl hl-term'>المدخل إلى الطب التجريبي (1865م)</span>."],
-              ["<strong>لويس باستور</strong> (<span class='hl hl-date'>1822–1895م</span>)", "علم الجراثيم، التخمر، كوليرا الدجاج، التعقيم، التطعيم ضد <span class='hl hl-term'>الجمرة الخبيثة</span> (سمّاه Vaccination تكريماً لـ <span class='hl hl-person'>جينر</span>)، و<span class='hl hl-term'>معهد باستور (1888م)</span>."],
-              ["<strong>روبرت كوخ</strong> (<span class='hl hl-date'>1843–1910م</span>)", "اكتشف بسن الـ 30 <span class='hl hl-term'>بكتيريا السل</span>، عزل <span class='hl hl-term'>بكتيريا الكوليرا</span>، ودرس الطاعون ومرض النوم."],
-              ["<strong>رودلف فرتشاو</strong> (<span class='hl hl-date'>1821–1902م</span>)", "كتاب <span class='hl hl-term'>علم أمراض الخلية (1858م)</span> («كل خلية تنشأ من خلية أخرى»)."],
-              ["<strong>الكيمياء والأدوية</strong>", "<span class='hl hl-date'>1806م</span> <span class='hl hl-drug'>المورفين</span> | <span class='hl hl-date'>1828م</span> <span class='hl hl-person'>فوهلر</span> يركّب <span class='hl hl-drug'>اليوريا</span> | <span class='hl hl-date'>1830م</span> <span class='hl hl-drug'>السالسلين</span> (أسبرين) | <span class='hl hl-person'>هومل (1864)</span> و<span class='hl hl-person'>نايتفل (1869)</span> (<span class='hl hl-drug'>الديجيتالين</span>) | <span class='hl hl-person'>فون ليبيج</span> (دهون/سكريات/بروتين) | <span class='hl hl-date'>1880م</span> صناعة الدواء بألمانيا."],
-              ["<strong>أدوات وفسيولوجيا</strong>", "<span class='hl hl-person'>شارل برافا</span> (<span class='hl hl-first'>أول محقن صغير</span>) | <span class='hl hl-person'>براون سيكوارد</span> (<span class='hl hl-first'>مؤسس الغدد الصماء</span> والمداواة العصارية) | <span class='hl hl-person'>جول ماري</span> (رائد التصوير السينمائي الطبي) | <span class='hl hl-person'>بيير بوتان</span> (مقياس ضغط الدم) | <span class='hl hl-person'>وليم إينتهوفن</span> (أول رسام قلب كهربائي) | <span class='hl hl-person'>إيفان بافلوف</span> (المنعكسات الشرطية)."],
-              ["<strong>التخدير والتعقيم</strong>", "<span class='hl hl-person'>وليام مورتون</span> (<span class='hl hl-date'>16 تشرين الأول 1846م</span>: أول جراحة بتخدير <span class='hl hl-drug'>الإيثر</span>) | <span class='hl hl-person'>جوزيف ليستر</span> (التعقيم بـ <span class='hl hl-drug'>الفينول</span> وخيوط <span class='hl hl-term'>Catgut</span>)."]
+              ["<span class='hl hl-person'>فرانسوا ماجندي</span> (دورة)", "<span class='hl hl-date'>1783–1855م</span>", "رأى أن التقدم يأتي من الفسيولوجيا التجريبية؛ <span class='hl hl-first'>مبتكر الصيدلة التجريبية</span>؛ دراسات بالعين والجهاز العصبي."],
+              ["<span class='hl hl-person'>كلود برنار</span>", "<span class='hl hl-date'>1813–1878م</span> (فرنسي)", "<span class='hl hl-first'>مؤسس مفهوم الوظيفة (Function)</span> و<span class='hl hl-term'>الوسط الداخلي</span>؛ كتابه «المدخل إلى الطب التجريبي» (<span class='hl hl-date'>1865م</span>)."],
+              ["<span class='hl hl-person'>لويس باستور</span> (دورة)", "<span class='hl hl-date'>1822–1895م</span>", "<span class='hl hl-first'>مطوّر علم الجراثيم</span>؛ لا تماثلية البلورات؛ التخمر؛ ميكروب كوليرا الدجاج؛ الآلات والضمادات المعقمة؛ لقاح الجمرة الخبيثة للأغنام (أطلق عليها <span class='hl hl-first'>التطعيم Vaccination</span> — وهو المصطلح الذي ابتكره <span class='hl hl-first'>جينز</span>! سؤال دورة مكرر مرتين!)؛ أُنشئ <span class='hl hl-term'>معهد باستور سنة 1888م</span>."],
+              ["<span class='hl hl-person'>روبرت كوخ</span>", "<span class='hl hl-date'>1843–1910م</span> (ألماني)", "العقل الأكثر ابتكاراً (يماثل باستور)؛ اكتشف <span class='hl hl-first'>بكتيريا السل</span> (في الثلاثين من عمره)، عزل <span class='hl hl-first'>بكتيريا الكوليرا</span> بالهند ومصر، ودرس الطاعون ومرض النوم بأفريقيا."],
+              ["<span class='hl hl-person'>رودلف فرتشاو</span>", "<span class='hl hl-date'>1821–1902م</span>", "استعار مصطلح الخلية (cellule)؛ كتابه <strong>«علم أمراض الخلية»</strong> (<span class='hl hl-date'>1858م</span>): كل خلية تنشأ من خلية أخرى، وأسّس مجلة تشريح الأمراض."],
+              ["<span class='hl hl-person'>شارل برافا</span> (دورة) / <span class='hl hl-person'>فون ليبيج</span> / <span class='hl hl-person'>فريدريش فوهلر</span> (دورة)", "برافا (1791–1852) • ليبيج (1803–1873) • فوهلر (1800–1882)", "برافا: <span class='hl hl-first'>أول من استخدم المحقن الصغير المعدني</span> • ليبيج: ميّز الأغذية الثلاثة (دهون، سكريات، بروتين) • فوهلر: <span class='hl hl-first'>اكتشف وركّب اليوريا (1828م)</span>."],
+              ["<strong>كيمياء الاستخلاص</strong>", "<span class='hl hl-date'>1806–1880م</span>", "المورفين من الأفيون (<span class='hl hl-date'>1806م</span>) ثم الكودئين والهيرويين • <span class='hl hl-person'>هومل (1864م)</span> و<span class='hl hl-person'>نايثفل (1869م)</span>: الديجيتالين • استخلاص <span class='hl hl-drug'>السالسلين (الأسبرين)</span> من لحاء الصفصاف (<span class='hl hl-date'>1830م</span>) • ولادة صناعة الدواء بألمانيا (<span class='hl hl-date'>1880م</span>)."]
             ]
-          },
-          note: "*طُبع تاريخ كلود برنار معكوساً في الكتاب ص 174 (1878–1813م)."
-        },
+          }
+        }
+      ]
+    },
+    {
+      chapterId: "ch3",
+      sectionId: "ch3_s4",
+      headerTitle: "المبحث الرابع (ج3) — الفيزياء، الجراحة والتخدير، الأشعة، المناعة، والقرن العشرين",
+      bookRef: "ص 177 – 181",
+      blocks: [
         {
           id: "ch3_s4_b4",
           ribbon: "rose",
-          title: "ثورة الأشعة والراديوم والمناعة والزمر والبنسلين",
+          title: "الفيزياء الطبية، تجديد الجراحة والتخدير، والمختصون الجدد",
           bullets: [
-            "<strong>الأشعة والراديوم:</strong> <span class='hl hl-person'>وليم رونتجن</span> اكتشف <span class='hl hl-first'>أشعة إكس (X) سنة 1895م</span> | <span class='hl hl-person'>أرمون إمبرت (1896م)</span> (مونبلييه) كتاب التصوير بالأشعة | <span class='hl hl-person'>هنري بيكوريل</span> (أشعة اليورانيوم) | <span class='hl hl-person'>بيير وماري كوري</span> اكتشفا <span class='hl hl-drug'>الراديوم</span> والعلاج الإشعاعي (<span class='hl hl-term'>طريقة كوري</span>).",
-            "<strong>الطعوم والمناعة والزمر الدموية:</strong>",
-            "• <span class='hl hl-person'>كالمت وجيورين (1921م)</span>: لقاح السل <span class='hl hl-term'>BCG</span>. | <span class='hl hl-person'>إيلي متشنكوف</span>: ظاهرة <span class='hl hl-term'>البلعمة</span>. | <span class='hl hl-person'>فرناند فيدال</span>: ظاهرة <span class='hl hl-term'>التلازن (Agglutination)</span>.",
-            "• <span class='hl hl-person'>كارل لاندشتينر (1868–1943م)</span>: <span class='hl hl-first'>أول من اكتشف الزمر الدموية الأربعة (O, AB, A, B)</span> وعامل <span class='hl hl-term'>رايزوس (Rhesus)</span> في قرود Macacus Rhesus.",
-            "• <span class='hl hl-person'>شارل ريشيه</span>: <span class='hl hl-term'>الحساسية المفرطة (Anaphylaxie)</span> (شقائق النعمان بالكلاب) | <span class='hl hl-person'>كلمنس فون بيركه</span>: كلمة <span class='hl hl-term'>أرجيه (Allergie)</span> | <span class='hl hl-person'>بول إيرليش</span>: <span class='hl hl-term'>أمراض المناعة الذاتية</span>.",
-            "• <span class='hl hl-person'>أرسن دارسونفال</span>: طوّر <span class='hl hl-term'>الفيزياء الطبية</span>. | <span class='hl hl-person'>ألكسندر فيلمنج (1928م)</span>: اكتشف قتل البكتيريا بفطر <span class='hl hl-drug'>بنسيليوم نوتاتم (Penicillium Notatum)</span> (<span class='hl hl-first'>البنسلين</span>)."
+            "اكتُشفت الخمائر وسُمّيت <span class='hl hl-term'>الأنزيمات</span> بألمانيا، واستُخدم ميزان الحرارة بفرنسا، وابتُكر منظار العين والمناظير الداخلية.",
+            "<strong><span class='hl hl-person'>تشارلز براون سيكوارد</span> (<span class='hl hl-date'>1817–1894م</span> — دورة):</strong> <span class='hl hl-first'>مؤسس علم الغدد الصماء (Endocrinology)</span> ومبتكر المداواة العصارية (خلاصة الغدد الصماء) • <strong><span class='hl hl-person'>جول ماري</span> (<span class='hl hl-date'>1830–1904م</span> — دورة):</strong> <span class='hl hl-first'>رائد التصوير السينمائي الطبي</span> • <strong><span class='hl hl-person'>إيفان بافلوف</span> (دورة):</strong> وصف <span class='hl hl-first'>المنعكسات الشرطية</span> (الهضم).",
+            "<strong>الأجهزة (دورة!):</strong> مقياس ضغط الدم ← <span class='hl hl-person'>بيير بوتان</span> • رسّام وتخطيط كهربائية القلب ← الهولندي <span class='hl hl-person'>وليم إينتهوفن</span>.",
+            "<strong>التخدير والتعقيم والمختصون الجدد:</strong> <span class='hl hl-person'>وليام مورتون</span> أجرى أول عملية جراحية على الرقبة بالتخدير بـ <span class='hl hl-drug'>الإيثر</span> (<span class='hl hl-date'>16 تشرين الأول 1846م</span>) • <span class='hl hl-person'>جوزيف ليستر</span> (<span class='hl hl-date'>1827–1917م</span>) طوّر التعقيم بـ <span class='hl hl-drug'>الفينول</span> وأدخل خيوط <span class='hl hl-drug'>معي الأغنام (Catgut)</span> المغمورة بالفينول • <span class='hl hl-person'>ويليام أوسلر</span> (<span class='hl hl-date'>1849–1919م</span>) أسّس مع الجراح <span class='hl hl-person'>هالشتد</span> مدرسة <span class='hl hl-term'>جون هوبكنز</span> ببالتيمور • <span class='hl hl-person'>جان مارتان شاركو</span> (<span class='hl hl-date'>1825–1893م</span>) أسّس مدرسة <span class='hl hl-term'>السالبترير</span> بباريس."
           ]
+        },
+        {
+          id: "ch3_s4_b5",
+          ribbon: "blue",
+          title: "ثورة الأشعة، الطعوم والمناعة، الكيمياء الحيوية، والبنسلين (ق 20م)",
+          table: {
+            headers: ["العالِم والتاريخ", "الاكتشاف المزلزل (كلها أسئلة دورات!)"],
+            rows: [
+              ["<span class='hl hl-person'>وليم رونتجن</span> (<span class='hl hl-date'>1845–1923م</span>) و<span class='hl hl-person'>أرمون إمبرت</span>", "رونتجن اكتشف <span class='hl hl-first'>الأشعة السينية X</span> (<span class='hl hl-date'>1895م</span>)؛ إمبرت نشر كتاب التصوير بالأشعة بمونبلييه (<span class='hl hl-date'>1896م</span>) ← ثم الباريوم والتصوير الطبقي."],
+              ["<span class='hl hl-person'>هنري بيكوريل</span> (<span class='hl hl-date'>1852–1919م</span>) و<span class='hl hl-person'>بيير وماري كوري</span>", "بيكوريل: إشعاع اليورانيوم • بيير (<span class='hl hl-date'>1859–1906م</span>) وماري كوري (<span class='hl hl-date'>1867–1934م</span>): <span class='hl hl-first'>الراديوم</span> والعلاج الشعاعي للسرطان."],
+              ["<span class='hl hl-person'>ألبرت كالمت</span> و<span class='hl hl-person'>كافن جيورين</span> (<span class='hl hl-date'>1921م</span>)", "تطعيم جديد ضد السل: لقاح <span class='hl hl-first'>BCG (ب س ج)</span>."],
+              ["<span class='hl hl-person'>إيلي متشنكوف</span> (<span class='hl hl-date'>1845–1916م</span>) و<span class='hl hl-person'>فرناند فيدال</span> (<span class='hl hl-date'>1862–1929م</span>)", "متشنكوف (تلميذ باستور): <span class='hl hl-first'>ظاهرة البلعمة</span> • فيدال (دورة): <span class='hl hl-first'>ظاهرة التلازن (التراص)</span>."],
+              ["<span class='hl hl-person'>كارل لاندشتيز</span> (<span class='hl hl-date'>1868–1943م</span> — دورة)", "<span class='hl hl-first'>الزمر الدموية الأربع (A, B, AB, O)</span> + اكتشاف عامل <span class='hl hl-term'>ريزوس (Rhesus)</span> في قردة ماكوكس رايزوس."],
+              ["<span class='hl hl-person'>شارل ريشيه</span> و<span class='hl hl-person'>كلمنس فون بيركه</span> (<span class='hl hl-date'>1874–1929م</span>)", "ريشيه (دورة مكررة!): <span class='hl hl-first'>ظاهرة التحسس</span> (شقائق النعمان بالكلاب: Anaphylaxie) • فون بيركه: دقّق آلية <span class='hl hl-term'>الأرجية (Allergie)</span>."],
+              ["<span class='hl hl-person'>بول إيرليش</span> (<span class='hl hl-date'>1854–1915م</span>) و<span class='hl hl-person'>أرسن دارسونفال</span> (<span class='hl hl-date'>1851–1904م</span>)", "إيرليش: بعض التهابات المفاصل من <span class='hl hl-term'>أمراض المناعة الذاتية</span> • دارسونفال: طوّر <span class='hl hl-term'>الفيزياء الطبية</span> (لكن الكيمياء الحيوية كانت العامل الأساسي في ق 20م)."],
+              ["<span class='hl hl-person'>ألكسندر فيلمنج</span> (<span class='hl hl-date'>1881–1955م</span>)", "اكتشف سنة <span class='hl hl-date'>1928م</span> فطر <span class='hl hl-drug'>بنسليم نوتاتم (Penicillium Notatum)</span> (البنسلين)، وقاد الباحثون الأمريكيون اكتشاف الفيتامينات."]
+            ]
+          }
         }
       ]
     },
     {
       chapterId: "ch3",
       sectionId: "ch3_s5",
-      headerTitle: "المبحث الخامس — تاريخ العلوم الطبية في أمريكا",
+      headerTitle: "المبحث الخامس — تاريخ العلوم الطبية في أمريكا وتطورها",
       bookRef: "ص 182 – 187",
       blocks: [
         {
           id: "ch3_s5_b1",
-          ribbon: "blue",
-          title: "حضارات ما قبل كولومبوس، الطقوس، والمنشطات والهلوسة",
+          ribbon: "rose",
+          title: "ثراء الأمريكيتين قبل كولومبوس، السلوك الصحي، الزراعة، والمنبهات والمهلوسات",
           bullets: [
-            "<strong>الشعوب والآثار:</strong> بأمريكا الوسطى <span class='hl hl-term'>الأرواك والكاريبيون</span> (عصر حجري) و<span class='hl hl-term'>الأزتيك</span>؛ وبأمريكا الجنوبية آكلو لحوم البشر بالبرازيل vs أمراء <span class='hl hl-term'>الأنكا</span> بالبيرو. لم يعرفوا الحديد ولا العجلات ولا النقود، ونقلوا بضائعهم على حيوان <span class='hl hl-term'>اللاما</span> (فصيلة الإبل). آثارهم: <span class='hl hl-term'>ماشو بيتشو</span> وأسوار <span class='hl hl-term'>كوزكو</span> وكتب محررة على <span class='hl hl-term'>أوراق الأغاف (Agave)</span>.",
-            "<strong>الموتى والطقوس:</strong> حنّط <span class='hl hl-term'>البيرو</span> موتاهم بأوعية جنائزية، بينما <span class='hl hl-term'>المايا والأزتيك</span> حرقوا موتاهم. وفي لعبة <span class='hl hl-term'>البيلوت</span> بالمكسيك يُكرّم المنتصر بنزع قلب على مذبح الأضحية. والموت أثناء الولادة يرفع المرأة لمصاف الآلهة.",
-            "<strong>الغذاء والمنشطات والهلوسة:</strong> زرعوا الفاصوليا والبطاطس والذرة الصفراء ولم يعرفوا تربية الأغنام أو البقر أو الخيول، ومن الدهون عرفوا الزيت فقط.",
-            "• <span class='hl hl-drug'>الشيشا (Chicha)</span>: بيرة من الذرة الصفراء (عانوا من السقم الكحولي). | <span class='hl hl-drug'>أوراق الكوكا</span>: منشط لعضلة القلب للمرتفعات. | <span class='hl hl-drug'>التبغ</span>: للغبطة والنشوة.",
-            "• <strong>مواد الهلوسة:</strong> <span class='hl hl-drug'>المسكالين (Mescaline)</span> (من <span class='hl hl-term'>الصبار</span>) و<span class='hl hl-drug'>البيوتل (Peyotl)</span> (من <span class='hl hl-term'>الفطريات</span>)."
+            "<strong>تنوع الشعوب (سؤال نوطة):</strong> في أمريكا الوسطى (نهاية ق 15): <span class='hl hl-term'>الأرواك والكاريبيون</span> (يعيشون على طريقة <span class='hl hl-first'>العصر الحجري</span>)؛ وبقربهم <span class='hl hl-term'>الأزتيك</span> (إمبراطورية قوية ذات مدن جميلة). وفي الجنوب: العراة آكلو لحوم البشر بالبرازيل vs أمراء <span class='hl hl-term'>الأنكا</span> ذوي الملابس الفخمة. لم يعرفوا الحديد أو العجلات أو النقود؛ وبقيت آثارهم: <span class='hl hl-term'>ماشو بيتشو</span>، أسوار <span class='hl hl-term'>كوزكو</span>، والكتب المحررة على <span class='hl hl-first'>أوراق الأغاف (Agave)</span>.",
+            "<strong>الموتى والتضحيات:</strong> سكان <span class='hl hl-term'>البيرو</span> حنّطوا موتاهم في أوعية جنائزية (مع ثيابهم وأدواتهم)؛ بينما <span class='hl hl-term'>المايا والأزتيك</span> حرقوا موتاهم. بالمكسيك كُرّم المنتصر بلعبة <span class='hl hl-term'>البيلوت</span> بنزع قلبه على مذبح الأضحية. وكان <span class='hl hl-first'>موت المرأة أثناء الولادة يرفعها إلى مصاف الآلهة</span>.",
+            "<strong>الزراعة والكحول:</strong> زرع الجميع <span class='hl hl-drug'>الذرة الصفراء</span> (والفاصوليا والبطاطس)، ولم يعرفوا الأغنام أو البقر أو الخيول، و<span class='hl hl-first'>سكان البيرو وحدهم ربّوا حيوان اللاما</span> (فصيلة الإبل)، ولم يعرفوا من الدهنيات سوى الزيت. صنعوا من الذرة الصفراء بيرة <span class='hl hl-first'>«الشيشا» (Chicha)</span> وعصارة الأغاف (شباب الأزتيك أدمنوها، والعجائز باتزان).",
+            "<strong>المنبهات والمهلوسات والمعتقدات:</strong> شربوا منقوع الشاي ومضغوا <span class='hl hl-drug'>أوراق الكوكا</span> (منشط للقلب بالمرتفعات)، ودخّنوا <span class='hl hl-drug'>التبغ</span> (بالمسيسيبي والبرازيل والكاريبي). والمهلوسات: <span class='hl hl-first'>المسكالين</span> (من الصبار) و<span class='hl hl-first'>البيوتل</span> (من الفطريات — للكهنة والعرافين وحفلات الذعر الجماعي). ولم يتركوا لاهوتاً مكتوباً لكن وضعوا تقويماً، وكان <span class='hl hl-person'>تلالوك</span> إله المطر والماء بالمكسيك."
           ]
         },
         {
           id: "ch3_s5_b2",
-          ribbon: "green",
-          title: "المعالجات البدائية + تبادل الأدوية والأمراض مع أوروبا",
+          ribbon: "blue",
+          title: "الجراحة (الطرق الـ 7)، الطقوس، وتبادل الأمراض والنباتات مع أوروبا",
           bullets: [
-            "<strong>المعتقدات والجراحة البدائية:</strong> إله المطر والماء بالمكسيك <span class='hl hl-person'>تلالوك (Tlaloc)</span>. استخرجوا الأجسام الغريبة بـ <span class='hl hl-term'>أدوات خشبية</span>، وثقبوا الجماجم وشقوا الدمامل بـ <span class='hl hl-term'>الحجارة</span>، يتبعها دائماً <span class='hl hl-term'>المص</span>.",
-            "خاطوا الجروح بـ <span class='hl hl-first'>شعرة إنسان بإبرة عظمية أو بفكوك النمل العملاق</span> (يُقطع رأسه ويثبت بالحال). والجرح المزمن يُغسل بـ <span class='hl hl-drug'>الشيشا</span> ويُضمّد بالعسل أو <span class='hl hl-drug'>عصارة لبن المطاط</span>، وتُجبّر الكسور بدعامات خشبية. جهلوا التشريح تماماً؛ ومارسوا التعريق بكوخ طين والتبخير على حصيرة صفصاف فوق جمر مشتعل.",
-            "<strong>تبادل الأمراض:</strong> نقل الأوروبيون للهنود الزكام (صار التهاباً رئوياً مميتاً)، الحصبة، الحميراء، الجدري، والإنفلونزا.",
-            "<strong>تبادل الأدوية (نحو ثلث الأدوية الأوروبية بنهاية ق 18م):</strong>"
+            "<strong>الجراحة الـ 7 عند الهنود الأمريكيين (ص 185–186):</strong> (1) استخراج الأجسام الغريبة بأدوات <span class='hl hl-term'>خشبية</span>؛ (2) ثقب الجماجم بآلات <span class='hl hl-term'>حجرية</span>؛ (3) شق الدمامل بحجارة مسننة؛ (4) <span class='hl hl-term'>المصّ</span> للدم أو السم أو الصديد؛ (5) تخييط الجروح بشعرة رأس وإبرة عظام أو بـ <span class='hl hl-first'>فكوك النمل العملاق</span> (يُقطع رأسه ويثبت بالحال!)؛ (6) غسل الجرح المزمن بـ <span class='hl hl-drug'>الشيشا</span> وتضميده بالعسل أو <span class='hl hl-drug'>عصارة لبن المطاط</span>؛ (7) تجبير الكسور بدعامات خشبية. وجهلوا تماماً التشريح رغم طقوس نزع القلب (الأزتيك) وإخراج الأحشاء (البيرو) وقطع الرؤوس (قبائل الأمازون).",
+            "<strong>الاستحمام ومكانة المعالج:</strong> كوخ طيني أو خيمة لحمامات البخار وحصيرة صفصاف فوق جمر مشتعل؛ وتباينت مكانة المعالج: ساحر بأفريقيا، يشبه الطبيب أو العطار عند الأزتيك، وكاهن بالجنوب.",
+            "<strong>تبادل الأمراض والنباتات الطبية (ص 187 — سؤال نوطة!):</strong> نقل الأوروبيون أوبئة قاتلة (الحصبة، الحميراء، الجدري، الإنفلونزا، والزكام الذي يصبح التهاباً رئوياً مميتاً). وعادوا لأوروبا بـ 4 نباتات طبية ذهبية جعلت <span class='hl hl-first'>ثلث الأدوية الأوروبية من أصل أمريكي</span> (زادت الصيدلة ثراءً بـ 3 قرون أكثر من 4000 سنة منذ أمحوتب!):"
           ],
           table: {
-            headers: ["النبات الأمريكي المنقول لأوروبا", "الاستعمال العلاجي"],
+            headers: ["النبات الطبي الأمريكي", "الاستخدام الطبي الدقيق (ص 187)"],
             rows: [
-              ["<span class='hl hl-drug'>عرق الذهب</span>", "علاج <span class='hl hl-term'>الإسهال</span>"],
-              ["<span class='hl hl-drug'>عود الأنبياء</span>", "علاج <span class='hl hl-term'>الزهري</span>"],
-              ["<span class='hl hl-drug'>الكيناكينا (Quinaquina)</span>", "ضد <span class='hl hl-term'>الحمى</span>"],
-              ["<span class='hl hl-drug'>التبغ والكوكا</span>", "نباتات منشطة وطبية"]
+              ["1) <span class='hl hl-drug'>نبات عرق الذهب</span>", "علاج <span class='hl hl-term'>الإسهال</span>"],
+              ["2) <span class='hl hl-drug'>نبات عود الأنبياء</span> (سؤال نوطة!)", "علاج <span class='hl hl-first'>الزهري</span>"],
+              ["3) <span class='hl hl-drug'>الكيناكينا (Quinaquina)</span>", "ضد <span class='hl hl-term'>الحمى (الملاريا)</span>"],
+              ["4) <span class='hl hl-drug'>التبغ والكوكا</span>", "النشوة وتنشيط عضلة القلب"]
             ]
-          },
-          note: "ازدادت الصيدلة ثراءً خلال 3 قرون (بعد اكتشاف أمريكا) أكثر مما زادته خلال 4000 سنة منذ أمحوتب."
+          }
         }
       ]
     }
   ],
-  brainstorm: [
-    {
-      chapterId: "ch3",
-      ribbon: "rose",
-      title: "القرن 16–18م في 4 سطور",
-      points: [
-        "ق 16: فاسليوس (تركيب الجسم البشري 7 أجزاء، بازل 1543) | باريه (إلغاء الكي بالزيت المغلي) | جيدو جيدي (تكميل الأنف) | فرنل (مصطلح فسيولوجي) | فراكستور (السفلس 1530، العدوى المباشرة وغير المباشرة) | باراسيلوس (أبو الكيمياء الدوائية، الكحل).",
-        "ق 17: هارفي (الدورة الدموية) | إستاكيو (القناة الصدرية) | أسيلي (اللمفاوية بالمساريقا 1622) | بيكيه (التقاء اللمف تحت الترقوة) | ليونهوك (المجهر) | دو جراف (جريب المبيض) | هيلمونت (كلمة غاز) | الكينين.",
-        "ق 18: وليم كولن (تصنيف الأمراض) | هوفمان (علم تشريح الأمراض) | التطعيم الجماعي ضد الجدري."
-      ]
-    },
-    {
-      chapterId: "ch3",
-      ribbon: "blue",
-      title: "القرن 19–20م وأمريكا في 5 سطور",
-      points: [
-        "كلود برنار (الوسط الداخلي، المدخل للطب التجريبي 1865) | باستور (الجمرة الخبيثة، معهد باستور 1888) | كوخ (السل والكوليرا) | فرتشاو (أمراض الخلية 1858).",
-        "مورفين (1806)، يوريا فوهلر (1828)، سالسلين (1830)، محقن برافا، غدد صماء براون سيكوارد، ضغط الدم بوتان، رسام القلب إينتهوفن، إيثر مورتون (1846)، فينول ليستر.",
-        "رونتجن (أشعة X 1895)، كوري (الراديوم)، كالمت وجيورين (BCG 1921)، متشنكوف (البلعمة)، فيدال (التلازن)، لاندشتينر (الزمر 4 + رايزوس)، ريشيه (Anaphylaxie)، فون بيركه (Allergie)، إيرليش (المناعة الذاتية)، فيلمنج (البنسلين 1928).",
-        "أمريكا: البيرو (تحنيط + لاما) vs المايا والأزتيك (حرق الموتى) | كتب على ورق الأغاف | الشيشا (ذرة صفراء) | مسكالين (صبار) وبيوتل (فطريات) | خياطة بشعرة إنسان أو فكوك النمل العملاق.",
-        "نباتات أمريكا لأوروبا (ثلث الأدوية): عرق الذهب (إسهال)، عود الأنبياء (زهري)، الكيناكينا (حمى)."
-      ]
-    }
-  ],
   timeline: [
-    { chapterId: "ch3", date: "1530م / 1546م", text: "قصيدة فراكستور عن السفلس (1530م) وكتابه عن العدوى المباشرة وغير المباشرة (1546م)." },
-    { chapterId: "ch3", date: "1543م", text: "ظهور كتاب أندرياس فاسليوس «تركيب الجسم البشري في 7 أجزاء» في بازل." },
-    { chapterId: "ch3", date: "1622م", text: "جاسبار أسيلي يكشف الأوعية اللمفاوية بالمساريقا." },
-    { chapterId: "ch3", date: "1806 / 1828 / 1830م", text: "المورفين (1806م)، يوريا فوهلر (1828م)، السالسلين من الصفصاف (1830م)." },
-    { chapterId: "ch3", date: "16 تشرين الأول 1846م", text: "وليام مورتون يجري أول جراحة على الرقبة بتخدير الإيثر." },
-    { chapterId: "ch3", date: "1858م / 1865م", text: "«علم أمراض الخلية» لفرتشاو (1858م) و«المدخل إلى الطب التجريبي» لكلود برنار (1865م)." },
-    { chapterId: "ch3", date: "1880م / 1888م", text: "ولادة صناعة الدواء بألمانيا (1880م) وتأسيس معهد باستور (1888م)." },
-    { chapterId: "ch3", date: "1895م / 1896م", text: "اكتشاف رونتجن لأشعة إكس (1895م) وكتاب أرمون إمبرت للتصوير بالأشعة (1896م)." },
-    { chapterId: "ch3", date: "1921م / 1928م", text: "لقاح السل BCG لكالمت وجيورين (1921م) واكتشاف فيلمنج للبنسلين (1928م)." }
+    { chapterId: "ch3", date: "1530م / 1543م / 1546م", text: "قصيدة الزهري لفراكستور (1530م)، «تركيب الجسم البشري» لفاسليوس (1543م)، وكتاب العدوى لفراكستور (1546م)" },
+    { chapterId: "ch3", date: "1622م / 1626م", text: "اكتشاف أسيلي للأوعية اللمفاوية بالمساريقا (1622م) ودراسة وليم هارفي للقلب والدم (1626م)" },
+    { chapterId: "ch3", date: "1806م / 1828م / 1830م", text: "استخلاص المورفين (1806م)، تركيب فوهلر لليوريا (1828م)، واستخلاص السالسلين/الأسبرين (1830م)" },
+    { chapterId: "ch3", date: "16 ت1 1846م / 1858م", text: "أول عملية بالتخدير بالإيثر بيد وليام مورتون (1846م) و«علم أمراض الخلية» لفرتشاو (1858م)" },
+    { chapterId: "ch3", date: "1865م / 1880م / 1888م", text: "«المدخل للطب التجريبي» لكلود برنار (1865م)، صناعة الدواء بألمانيا (1880م)، ومعهد باستور (1888م)" },
+    { chapterId: "ch3", date: "1895م / 1896م", text: "اكتشاف وليم رونتجن للأشعة السينية X (1895م) وكتاب أرمون إمبرت بمونبلييه (1896م)" },
+    { chapterId: "ch3", date: "1921م / 1928م", text: "لقاح السل BCG لكالمت وجيورين (1921م) واكتشاف ألكسندر فيلمنج للبنسلين (1928م)" }
   ],
   people: [
-    { chapterId: "ch3", name: "أندرياس فاسليوس (1514–1564م)", info: "صاحب «تركيب الجسم البشري في 7 أجزاء» (بازل 1543م)." },
-    { chapterId: "ch3", name: "أمبرواز باريه (ولد 1509م)", info: "تخلّى عن كي الجروح بالزيت المغلي أو الحديد المحمى." },
-    { chapterId: "ch3", name: "جان فرنل (1497–1558م)", info: "مبتكر مصطلح الفسيولوجي (physiologie) وصاحب «الطب العام»." },
-    { chapterId: "ch3", name: "باراسيلوس (1493–1540م)", info: "أبو الكيمياء الدوائية؛ امتدح ملح الأنتيموان (الكحل)." },
-    { chapterId: "ch3", name: "أنطون فون ليونهوك (1632–1723م)", info: "صانع الميكروسكوب؛ اكتشف الكريات الحمر والشعيرات والحيوانات المنوية." },
-    { chapterId: "ch3", name: "تشارلز براون سيكوارد (1817–1894م)", info: "مؤسس علم الغدد الصماء (Endocrinology) ومبتكر المداواة العصارية." },
-    { chapterId: "ch3", name: "كارل لاندشتينر (1868–1943م)", info: "أول من اكتشف الزمر الدموية الأربعة (O, AB, A, B) وعامل رايزوس." },
-    { chapterId: "ch3", name: "ألكسندر فيلمنج (1881–1955م)", info: "مكتشف البنسلين (Penicillium Notatum) سنة 1928م." }
+    { chapterId: "ch3", name: "بريخاريو دا كابري وأندرياس فاسليوس", info: "دا كابري نموذج طباعة كتب التشريح المصورة؛ فاسليوس «تركيب الجسم البشري في سبعة أجزاء» (1543م)" },
+    { chapterId: "ch3", name: "أمبرواز باريه وجيدو جيدي", info: "باريه تخلّى عن الكي بالزيت المغلي للجروح النارية؛ جيدي اشتهر بالتكميل الجراحي للأنف المجدوع" },
+    { chapterId: "ch3", name: "جان فرنل وجيرلامو فراكستور وباراسيلوس", info: "فرنل: «الطب العام» ومصطلح الفسيولوجي؛ فراكستور: قصيدة السفلس والعدوى؛ باراسيلوس: أبو الكيمياء الدوائية" },
+    { chapterId: "ch3", name: "هارفي وأسيلي وإستاكيو وليونهوك وهيلمونت", info: "هارفي الدورة الدموية؛ أسيلي اللمفاويات بالمساريقا؛ إستاكيو القناة الصدرية؛ ليونهوك الميكروسكوب؛ هيلمونت كلمة غاز" },
+    { chapterId: "ch3", name: "هوفمان وماجندي وبرنار وباستور وكوخ", info: "هوفمان علم تشريح الأمراض؛ ماجندي الصيدلة التجريبية؛ برنار مفهوم الوظيفة؛ باستور علم الجراثيم؛ كوخ السل والكوليرا" },
+    { chapterId: "ch3", name: "فرتشاو وبرافا وفون ليبيج وفوهلر", info: "فرتشاو «علم أمراض الخلية»؛ برافا أول محقن صغير؛ ليبيج الأغذية الثلاثة؛ فوهلر اليوريا (1828م)" },
+    { chapterId: "ch3", name: "سيكوارد وماري وبافلوف وبوتان وإينتهوفن", info: "سيكوارد الغدد الصماء؛ ماري التصوير السينمائي؛ بافلوف المنعكسات الشرطية؛ بوتان ضغط الدم؛ إينتهوفن تخطيط القلب" },
+    { chapterId: "ch3", name: "رونتجن وكوري ولاندشتيز وريشيه وفيدال وفيلمنج", info: "رونتجن أشعة X؛ كوري الراديوم؛ لاندشتيز الزمر الدموية؛ ريشيه التحسس؛ فيدال التلازن؛ فيلمنج البنسلين" }
   ],
-  traps: [
-    { chapterId: "ch3", title: "فخ: المسكالين vs البيوتل (مواد الهلوسة بأمريكا)", text: "المسكالين (Mescaline) مستخرج من «الصبار» | البيوتل (Peyotl) مستخرج من «الفطريات»." },
-    { chapterId: "ch3", title: "فخ: عرق الذهب vs عود الأنبياء vs الكيناكينا", text: "عرق الذهب ← الإسهال | عود الأنبياء ← الزهري | الكيناكينا ← الحمى (والكينين للملاريا)." },
-    { chapterId: "ch3", title: "فخ: ريشيه vs فون بيركه vs إيرليش", text: "شارل ريشيه = Anaphylaxie (الحساسية المفرطة) | كلمنس فون بيركه = Allergie (أرجيه) | بول إيرليش = أمراض المناعة الذاتية." },
-    { chapterId: "ch3", title: "فخ: تحنيط الموتى vs حرقهم بأمريكا", text: "سكان «البيرو» حنّطوا موتاهم بأوعية جنائزية | بينما «المايا والأزتيك» حرقوا موتاهم." }
-  ],
-  flashcards: [
-    { chapterId: "ch3", front: "من مبتكر مصطلح «الفسيولوجي»؟ ومن «أبو الكيمياء الدوائية»؟ ومن مبتكر كلمة «غاز»؟", back: "الفسيولوجي: جان فرنل | أبو الكيمياء الدوائية: باراسيلوس | كلمة غاز: فون هيلمونت." },
-    { chapterId: "ch3", front: "من اكتشف كلاً من: القناة الصدرية، الأوعية اللمفاوية بالمساريقا، التقاء اللمف تحت الترقوة؟", back: "القناة الصدرية: إستاكيو | المساريقا: جاسبار أسيلي (1622م) | تحت الترقوة: جان بيكيه." },
-    { chapterId: "ch3", front: "من هو «مؤسس علم الغدد الصماء»؟ ومن «أول من استخدم المحقن الصغير»؟", back: "الغدد الصماء (والمداواة العصارية): براون سيكوارد | المحقن الصغير: شارل برافا." },
-    { chapterId: "ch3", front: "ما الفرق بين: متشنكوف، فيدال، ولاندشتينر؟", back: "متشنكوف: البلعمة | فيدال: التلازن (Agglutination) | لاندشتينر: الزمر الدموية الأربعة + عامل رايزوس." },
-    { chapterId: "ch3", front: "كيف خاط الهنود الأمريكيون الجروح؟ وبماذا غسلوا الجرح المزمن؟", back: "خاطوها بشعرة إنسان بإبرة عظمية أو بفكوك النمل العملاق؛ وغسلوا الجرح المزمن بـ «الشيشا» وضمّدوه بالعسل أو لبن المطاط." },
-    { chapterId: "ch3", front: "بماذا استعملت أوروبا النباتات الأمريكية: عرق الذهب، عود الأنبياء، والكيناكينا؟", back: "عرق الذهب: الإسهال | عود الأنبياء: الزهري | الكيناكينا: الحمى." }
-  ],
-  matchPairs: [
-    { chapterId: "ch3", left: "أمبرواز باريه", right: "التخلي عن كي الجروح بالزيت المغلي" },
-    { chapterId: "ch3", left: "جيرولامو فراكستور", right: "قصيدة السفلس (1530) والعدوى المباشرة/غير المباشرة" },
-    { chapterId: "ch3", left: "فردريش هوفمان", right: "مصطلح علم تشريح الأمراض (جامعة هال)" },
-    { chapterId: "ch3", left: "كلود برنار", right: "الوسط الداخلي والمدخل للطب التجريبي (1865)" },
-    { chapterId: "ch3", left: "شارل برافا", right: "أول من استخدم المحقن الصغير" },
-    { chapterId: "ch3", left: "وليم إينتهوفن", right: "أول جهاز رسام القلب الكهربائي" },
-    { chapterId: "ch3", left: "المسكالين / البيوتل", right: "هلوسة من الصبار / من الفطريات" },
-    { chapterId: "ch3", left: "عود الأنبياء", right: "نبات أمريكي لعلاج الزهري" }
-  ],
-  quizzes: [
-    {
-      id: "ch3_q15",
-      chapterId: "ch3",
-      q: "الجراح الذي يعود إليه الفضل في التخلي عن كي الجروح بالزيت المغلي أو الحديد المحمى هو:",
-      opts: ["أندرياس فاسليوس", "أمبرواز باريه", "جيدو جيدي", "جوزيف ليستر"],
-      a: 1,
-      exp: "ص 169: الفرنسي أمبرواز باريه تخلّى عن كي الجروح بالزيت المغلي أو الحديد المحمى."
-    },
-    {
-      id: "ch3_q16",
-      chapterId: "ch3",
-      q: "مبتكر مصطلح «الفسيولوجي» (physiologie) وصاحب كتاب «الطب العام» هو:",
-      opts: ["باراسيلوس", "جان فرنل", "كلود برنار", "فرانسوا ماجندي"],
-      a: 1,
-      exp: "ص 170: الفرنسي جان فرنل (1497–1558م) ابتكر مصطلح الفسيولوجي."
-    },
+  quiz: [
     {
       id: "ch3_q17",
       chapterId: "ch3",
-      q: "يُعد «أبا الكيمياء الدوائية» وامتدح استعمال ملح الأنتيموان (الكحل):",
-      opts: ["فون هيلمونت", "فوهلر", "باراسيلوس", "فون ليبيج"],
-      a: 2,
-      exp: "ص 171: الألماني باراسيلوس (1493–1540م) يُعد أبا الكيمياء الدوائية."
+      q: "الجراح الإيطالي الذي اشتهر بعملية التكميل الجراحي للأنف المجدوع باستخدام قطعة جلد من الذراع هو:",
+      opts: ["أمبرواز باريه", "جيدو جيدي", "مجد فاسليوس", "بريخاريو دا كابري"],
+      a: 1,
+      exp: "ص 169 (سؤال دورة 2018–2019): جيدو جيدي (1509–1569م)، أما باريه فتخلّى عن كي الجروح النارية بالزيت المغلي."
     },
     {
       id: "ch3_q18",
       chapterId: "ch3",
-      q: "العالم الذي اكتشف «الأوعية اللمفاوية بالمساريقا» سنة 1622م هو:",
-      opts: ["بارتولميو إستاكيو", "جاسبار أسيلي", "جان بيكيه", "ريتشارد لور"],
-      a: 1,
-      exp: "ص 171–172: أسيلي (المساريقا 1622)، إستاكيو (القناة الصدرية قبله بقرن)، بيكيه (التقاء اللمف تحت الترقوة)."
+      q: "من هو مؤلف كتاب «الطب العام» ومبتكر مصطلح «الفسيولوجي» (علم وظائف الأعضاء)؟",
+      opts: ["جان فرنل", "جيرلامو فراكستور", "باراسيلوس", "فريدريش هوفمان"],
+      a: 0,
+      exp: "ص 170 (سؤال نوطة): الفرنسي جان فرنل (1497–1558م)."
     },
     {
       id: "ch3_q19",
       chapterId: "ch3",
-      q: "مبتكر كلمة «غاز» (gaz) في القرن السابع عشر هو:",
-      opts: ["ليونهوك", "جان باتيست فون هيلمونت", "فردريش فوهلر", "وليم كولن"],
+      q: "من لُقّب بـ «أبي الكيمياء الدوائية» (رفض جالينوس وأرسطو ونصح بملح الأنتيموان)؟",
+      opts: ["جان باتيست فون هيلمونت", "باراسيلوس", "فريدريش فوهلر", "فرانسوا ماجندي"],
       a: 1,
-      exp: "ص 172: جان باتيست فون هيلمونت (1577–1644م) مبتكر كلمة غاز."
+      exp: "ص 171 (سؤال دورة 2018–2019): الألماني باراسيلوس (1493–1540م)."
     },
     {
       id: "ch3_q20",
       chapterId: "ch3",
-      q: "يعود مصطلح «علم تشريح الأمراض» (Anatomic Pathologique) في القرن الثامن عشر إلى:",
-      opts: ["وليم كولن", "فردريش هوفمان", "رودلف فرتشاو", "فاسليوس"],
-      a: 1,
-      exp: "ص 173: فردريش هوفمان من جامعة هال هو صاحب مصطلح علم تشريح الأمراض."
+      q: "من اكتشف القناة الصدرية، ومن اكتشف الأوعية اللمفاوية بالمساريقا (1622م) على الترتيب؟",
+      opts: ["بارتولميو إستاكيو / جاسبار أسيلي", "جان بيكيه / ريتشارد لور", "جاسبار أسيلي / بارتولميو إستاكيو", "وليم هارفي / ليونهوك"],
+      a: 0,
+      exp: "ص 171 (سؤال نوطة): إستاكيو اكتشف القناة الصدرية، وجاسبار أسيلي اكتشف الأوعية اللمفاوية بالمساريقا (1622م)."
     },
     {
       id: "ch3_q21",
       chapterId: "ch3",
-      q: "صاحب كتاب «المدخل إلى الطب التجريبي» (1865م) ومؤسس مفهومي «الوظيفة» و«الوسط الداخلي» هو:",
-      opts: ["فرانسوا ماجندي", "كلود برنار", "لويس باستور", "رودلف فرتشاو"],
+      q: "مبتكر كلمة «غاز» (gaz) ورائد الكيمياء الطبية في شمال أوروبا بالقرن السابع عشر هو:",
+      opts: ["باراسيلوس", "جان باتيست فون هيلمونت", "فريدريش فوهلر", "فون ليبيج"],
       a: 1,
-      exp: "ص 174: كلود برنار أسس مفهومي الوظيفة والوسط الداخلي وكتب المدخل إلى الطب التجريبي (1865م)."
+      exp: "ص 172 (سؤال دورة 2017–2018): جان باتيست فون هيلمونت (1577–1644م)."
     },
     {
       id: "ch3_q22",
       chapterId: "ch3",
-      q: "استُخلصت مادة «السالسلين» من لحاء الصفصاف (الأسبرين حالياً) سنة:",
-      opts: ["1806م", "1828م", "1830م", "1880م"],
-      a: 2,
-      exp: "ص 176: المورفين 1806م، اليوريا 1828م، السالسلين من الصفصاف 1830م، صناعة الدواء بألمانيا 1880م."
+      q: "يعود مصطلح «علم تشريح الأمراض» (Anatomic Pathologique) في القرن الثامن عشر إلى الطبيب:",
+      opts: ["وليم كولن", "فريدريش هوفمان", "رودلف فرتشاو", "كلود برنار"],
+      a: 1,
+      exp: "ص 173 (سؤال دورة 2018–2019): فريدريش هوفمان (1660–1742م) من جامعة هال."
     },
     {
       id: "ch3_q23",
       chapterId: "ch3",
-      q: "وُصف بأنه «مؤسس علم الغدد الصماء» (Endocrinology) وابتكر «المداواة العصارية»:",
-      opts: ["جول ماري", "تشارلز براون سيكوارد", "شارل برافا", "فون ليبيج"],
-      a: 1,
-      exp: "ص 177: تشارلز براون سيكوارد (1817–1894م) مؤسس علم الغدد الصماء ومبتكر المداواة العصارية."
+      q: "مبتكر «الصيدلة التجريبية» هو ... ومؤسس مفهوم «الوظيفة» والوسط الداخلي هو ... على الترتيب:",
+      opts: ["فرانسوا ماجندي / كلود برنار", "كلود برنار / فرانسوا ماجندي", "لويس باستور / روبرت كوخ", "أنطون فوركوري / فرتشاو"],
+      a: 0,
+      exp: "ص 174 (سؤال دورة 2017–2018 ونوطة): فرانسوا ماجندي مبتكر الصيدلة التجريبية، وكلود برنار مؤسس مفهوم الوظيفة."
     },
     {
       id: "ch3_q24",
       chapterId: "ch3",
-      q: "أول جراحة على الرقبة بتخدير الإيثر أجراها وليام مورتون في:",
-      opts: ["16 تشرين الأول 1846م", "1858م", "1865م", "1895م"],
-      a: 0,
-      exp: "ص 178: أُجريت أول عملية على الرقبة في 16 تشرين الأول 1846م على يد وليام مورتون باستخدام الإيثر."
+      q: "مبتكر مصطلح «التطعيم» (Vaccination) الذي استعمله باستور تكريماً له هو:",
+      opts: ["باستور", "جينز", "كوخ", "كالمت"],
+      a: 1,
+      exp: "ص 175 (سؤال دورة مكرر في 2017–2018 و2018–2019!): جينز هو مبتكر مصطلح التطعيم."
     },
     {
       id: "ch3_q25",
       chapterId: "ch3",
-      q: "مبتكر أول جهاز لتسجيل النشاط الكهربائي لعضلة القلب (رسام القلب الكهربائي) هو الهولندي:",
-      opts: ["بيير بوتان", "وليم إينتهوفن", "وليم رونتجن", "أرسن دارسونفال"],
-      a: 1,
-      exp: "ص 178: بيير بوتان اكتشف مقياس ضغط الدم، أما الهولندي وليم إينتهوفن فمبتكر أول رسام قلب كهربائي."
+      q: "أول من استخدم المحقن الصغير المعدني هو ... ومكتشف ومركّب اليوريا (1828م) هو ... على الترتيب:",
+      opts: ["شارل برافا / فريدريش فوهلر", "فون ليبيج / شارل برافا", "فريدريش فوهلر / رودلف فرتشاو", "جوزيف ليستر / وليام مورتون"],
+      a: 0,
+      exp: "ص 176–177 (سؤال دورة مكرر): شارل برافا أول من استخدم المحقن الصغير، وفريدريش فوهلر اكتشف اليوريا (1828م)."
     },
     {
       id: "ch3_q26",
       chapterId: "ch3",
-      q: "اكتشف «الزمر الدموية الأربعة» (O, AB, A, B) وعامل رايزوس العالم:",
-      opts: ["فرناند فيدال", "إيلي متشنكوف", "كارل لاندشتينر", "بول إيرليش"],
-      a: 2,
-      exp: "ص 180: كارل لاندشتينر (1868–1943م) أول من اكتشف الزمر الدموية الأربعة وعامل رايزوس."
+      q: "مؤسس علم الغدد الصماء (Endocrinology) ومبتكر المداواة العصارية هو:",
+      opts: ["جول ماري", "تشارلز براون سيكوارد", "إيفان بافلوف", "أرسن دارسونفال"],
+      a: 1,
+      exp: "ص 177 (سؤال دورة 2017–2018): تشارلز براون سيكوارد (1817–1894م)."
     },
     {
       id: "ch3_q27",
       chapterId: "ch3",
-      q: "العالم الذي دقّق مصطلح «أرجيه» (Allergie) ليحل تدريجياً محل Anaphylaxie هو:",
-      opts: ["شارل ريشيه", "كلمنس فون بيركه", "بول إيرليش", "ألبرت كالمت"],
-      a: 1,
-      exp: "ص 180: شارل ريشيه وصف Anaphylaxie، وكلمنس فون بيركه دقّق مصطلح Allergie."
+      q: "مكتشف مقياس ضغط الدم هو ... ومبتكر جهاز تخطيط كهربائية القلب هو ... على الترتيب:",
+      opts: ["بيير بوتان / وليم إينتهوفن", "جول ماري / بيير بوتان", "وليم رونتجن / وليم إينتهوفن", "إيفان بافلوف / جان شاركو"],
+      a: 0,
+      exp: "ص 178 (سؤال دورة 2017–2018): بيير بوتان (ضغط الدم)، والهولندي وليم إينتهوفن (تخطيط القلب)، وجول ماري (التصوير السينمائي)."
     },
     {
       id: "ch3_q28",
       chapterId: "ch3",
-      q: "تُستخرج مادة الهلوسة الأمريكية «المسكالين» من …… بينما يُستخرج «البيوتل» من ……:",
-      opts: ["الفطريات — الصبار", "الصبار — الفطريات", "الذرة الصفراء — الأغاف", "الكوكا — التبغ"],
-      a: 1,
-      exp: "ص 185: المسكالين (Mescaline) من أحد أنواع الصبار، والبيوتل (Peyotl) من أحد الفطريات."
+      q: "مكتشف ظاهرة «التلازن» (التراص) هو ... ومكتشف ظاهرة «التحسس» هو ... ومكتشف «البلعمة» هو ... على الترتيب:",
+      opts: ["فيدال / شارل ريشيه / إيلي متشنكوف", "ريشيه / فيدال / بول إيرليش", "لاندشتيز / ريشيه / كالمت", "متشنكوف / فيدال / ريشيه"],
+      a: 0,
+      exp: "ص 180 (أسئلة دورات 2017–2018 و2018–2019): فرناند فيدال (التلازن)، شارل ريشيه (التحسس)، إيلي متشنكوف (البلعمة)."
     },
     {
       id: "ch3_q29",
       chapterId: "ch3",
-      q: "استُعمل نبات «عود الأنبياء» المنقول من أمريكا إلى أوروبا في علاج:",
-      opts: ["الإسهال", "الزهري", "الحمى", "الجروح المزمنة"],
-      a: 1,
-      exp: "ص 187: عرق الذهب للإسهال، عود الأنبياء للزهري، الكيناكينا ضد الحمى."
+      q: "من هو أول من اكتشف الزمر الدموية الأربع الكبرى (A, B, AB, O)؟",
+      opts: ["كارل لاندشتيز", "شارل ريشيه", "بول إيرليش", "ألكسندر فيلمنج"],
+      a: 0,
+      exp: "ص 180 (سؤال دورة 2017–2018): كارل لاندشتيز (1868–1943م)."
     },
     {
       id: "ch3_q30",
       chapterId: "ch3",
-      q: "كانت «الشيشا» (Chicha) التي يصنعها سكان أمريكا ما قبل كولومبوس هي:",
-      opts: ["بيرة من الذرة الصفراء وتُستخدم أيضاً لغسل الجرح المزمن", "عصارة من أوراق الكوكا", "مسحوق من أوراق الأغاف", "مادة للتحنيط"],
+      q: "مكتشف الأشعة السينية (X) سنة 1895م هو:",
+      opts: ["هنري بيكوريل", "وليم رونتجن", "بيير كوري", "أرمون إمبرت"],
+      a: 1,
+      exp: "ص 179 (سؤال دورة 2017–2018): وليم رونتجن (1845–1923م)."
+    },
+    {
+      id: "ch3_q31",
+      chapterId: "ch3",
+      q: "من هي الشعوب التي كانت تعيش على طريقة العصر الحجري في أمريكا الوسطى نهاية القرن 15م؟",
+      opts: ["الأزتيك", "المايا", "الأرواك والكاريبيون", "الأنكا"],
+      a: 2,
+      exp: "ص 182 (سؤال نوطة): الأرواك والكاريبيون، بينما أسّس الأزتيك إمبراطورية قوية ذات مدن جميلة."
+    },
+    {
+      id: "ch3_q32",
+      chapterId: "ch3",
+      q: "من قام بتحنيط موتاهم في أوعية جنائزية وكانوا وحدهم من ربّوا حيوان «اللاما» في أمريكا قبل كولومبوس؟",
+      opts: ["الأزتيك", "المايا", "سكان البيرو", "الأرواك"],
+      a: 2,
+      exp: "ص 183–184 (سؤال نوطة): سكان البيرو حنّطوا موتاهم وربّوا اللاما، بينما حرق المايا والأزتيك موتاهم."
+    },
+    {
+      id: "ch3_q33",
+      chapterId: "ch3",
+      q: "البيرة المعروفة باسم «الشيشا» في أمريكا قبل كولومبوس كانت تُصنع من ... والنبات المهلوس المستخرج من الصبار هو ...:",
+      opts: ["الذرة الصفراء / المسكالين", "البطاطس / البيوتل", "الفاصوليا / الكوكا", "عصارة الأغاف / التبغ"],
       a: 0,
-      exp: "ص 184 و186: الشيشا بيرة من الذرة الصفراء، وكانوا يغسلون بها الجرح المزمن."
+      exp: "ص 184–185 (سؤال نوطة): الشيشا من الذرة الصفراء؛ المسكالين من الصبار والبيوتل من الفطريات."
+    },
+    {
+      id: "ch3_q34",
+      chapterId: "ch3",
+      q: "استُخدم نبات «عود الأنبياء» الأمريكي في علاج ... بينما استُخدم «عرق الذهب» في علاج ... على الترتيب:",
+      opts: ["الزهري / الإسهال", "الحمى / الزكام", "الإسهال / الزهري", "الملاريا / السعال"],
+      a: 0,
+      exp: "ص 187 (سؤال نوطة): عود الأنبياء للزهري، عرق الذهب للإسهال، والكيناكينا ضد الحمى."
     }
   ]
 });
